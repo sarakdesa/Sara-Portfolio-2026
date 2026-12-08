@@ -5284,23 +5284,25 @@ textarea.w-select {
         max-width: 100vw;
         flex-wrap: nowrap;
         justify-content: flex-start;
-        gap: 18px;
+        gap: 24px;
         margin: 0;
-        padding: 2px 0;
+        padding: 2px 12px;
         overflow: hidden;
         white-space: nowrap;
         box-sizing: border-box;
-        animation: mobile-traits-scroll 18s linear infinite;
+        animation: mobile-traits-scroll 24s linear infinite;
     }
 
     .list-2 li {
         flex: 0 0 auto;
+        min-width: max-content;
         line-height: 22px;
+        text-align: center;
     }
 
     @keyframes mobile-traits-scroll {
-        from { transform: translateX(0); }
-        to { transform: translateX(-50%); }
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
     }
 
     .list-3 {
@@ -5556,8 +5558,22 @@ textarea.w-select {
 }
 
 @media screen and (max-width: 479px) {
+    .navbar-logo-center-container-2 {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        padding-left: 8px;
+        padding-right: 8px;
+        box-sizing: border-box;
+    }
+
     .nav-menu-three {
         display: grid !important;
+        width: 292px !important;
+        max-width: calc(100% - 16px) !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
         grid-template-columns: minmax(0, 1fr) !important;
         grid-template-rows: auto auto !important;
         justify-items: center;
