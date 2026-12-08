@@ -5157,15 +5157,21 @@ textarea.w-select {
     }
 
     .nav-menu-three {
-        flex-wrap: wrap !important;
+        display: grid !important;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
         justify-content: center;
-        gap: 4px;
-        padding: 8px 10px;
+        gap: 2px;
+        padding: 10px;
     }
 
     .nav-menu-block {
+        grid-column: 1;
+        grid-row: 1;
+        width: 100%;
         flex: 0 0 100%;
         justify-content: center;
+        align-items: center;
         gap: 4px;
     }
 
@@ -5176,6 +5182,9 @@ textarea.w-select {
     }
 
     .nav-menu-three .button-primary {
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: center;
         padding: 6px 12px;
         font-size: 11px;
         letter-spacing: 1px;
@@ -5204,6 +5213,44 @@ textarea.w-select {
     .hero-split-3 {
         width: 100%;
         max-width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-wrapper-two,
+    .hero-wrapper-two-2,
+    .container-6,
+    .container-7,
+    .container-8,
+    .container-9,
+    .gallery-block,
+    .features-wrapper-two,
+    .features-right,
+    .heading-2,
+    .heading-3,
+    .heading-4,
+    .margin-bottom-24px-2,
+    .margin-bottom-24px-3,
+    .paragraph,
+    .paragraph-2,
+    .paragraph-3,
+    .centered-heading-2 {
+        text-align: center;
+    }
+
+    .features-wrapper-two,
+    .features-right,
+    .features-block-two,
+    .hero-wrapper-two,
+    .hero-wrapper-two-2,
+    .gallery-block {
+        align-items: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .features-block-two {
+        justify-content: center;
     }
 
     .list {
