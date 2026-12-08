@@ -5453,6 +5453,12 @@ textarea.w-select {
 }
 
 @media screen and (min-width: 480px) {
+    html,
+    body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
     .list-2 {
         width: 100%;
         max-width: 100%;
