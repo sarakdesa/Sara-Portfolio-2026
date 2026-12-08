@@ -5478,6 +5478,16 @@ textarea.w-select {
     .list-2 li {
         flex: 0 1 auto;
     }
+
+    .list-2 li[aria-hidden="true"] {
+        display: none;
+    }
+
+    .logos-without-title {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
 }
 
 /* RESPONSIVE NAVBAR */
