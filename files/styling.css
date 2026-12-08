@@ -5399,3 +5399,27 @@ textarea.w-select {
         display: none !important;
     }
 }
+
+@media screen and (max-width: 479px) {
+    .nav-menu-three {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-rows: auto auto !important;
+        justify-items: center;
+        align-items: center;
+        gap: 4px !important;
+    }
+
+    .nav-menu-three .nav-menu-block {
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-menu-three .button-primary {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+        justify-self: center;
+    }
+}
