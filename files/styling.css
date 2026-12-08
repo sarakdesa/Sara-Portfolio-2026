@@ -5280,8 +5280,8 @@ textarea.w-select {
     }
 
     .list-2 {
-        width: 100%;
-        max-width: 100%;
+        width: 100vw;
+        max-width: 100vw;
         flex-wrap: nowrap;
         justify-content: flex-start;
         gap: 18px;
@@ -5334,6 +5334,8 @@ textarea.w-select {
 
     .logos-without-title .container-3,
     .logos-without-title .clients-wrapper-three {
+        width: 100vw;
+        max-width: 100vw;
         height: 20px;
         min-height: 20px;
         margin: 0 auto;
