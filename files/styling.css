@@ -5450,6 +5450,28 @@ textarea.w-select {
     }
 }
 
+@media screen and (min-width: 480px) {
+    .list-2 {
+        width: 100%;
+        max-width: 100%;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        gap: 51px;
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+        white-space: nowrap;
+        transform: none;
+        animation: none;
+        box-sizing: border-box;
+    }
+
+    .list-2 li {
+        flex: 0 1 auto;
+    }
+}
+
 /* RESPONSIVE NAVBAR */
 
 @media screen and (max-width: 991px) {
