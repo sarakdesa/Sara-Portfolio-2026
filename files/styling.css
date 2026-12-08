@@ -5380,6 +5380,41 @@ textarea.w-select {
         text-align: center;
     }
 
+    .logos-quote-divider-2 > .list-3:last-child {
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logos-quote-divider-2 > .list-3:last-child .list-item-7 {
+        width: 100%;
+        margin: 0 0 12px;
+        text-align: center;
+    }
+
+    .logos-quote-divider-2 > .list-3:last-child .list-7 {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logos-quote-divider-2 > .list-3:last-child .list-7 li {
+        width: 100%;
+        margin: 0 0 8px;
+        padding: 0;
+        text-align: center;
+    }
+
+    .logos-quote-divider-2 > .list-3:last-child .button-2 {
+        width: min(225px, 80vw);
+        max-width: 225px;
+        display: inline-block;
+        margin: 0;
+    }
+
     .logos-quote-block .button-2 {
         width: min(225px, 80vw);
         max-width: 225px;
