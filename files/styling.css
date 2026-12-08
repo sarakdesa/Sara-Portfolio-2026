@@ -5280,12 +5280,25 @@ textarea.w-select {
     }
 
     .list-2 {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px 16px;
-        margin-right: 0;
-        overflow: visible;
-        white-space: normal;
+        width: 100%;
+        max-width: 100%;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 12px;
+        margin: 0;
+        padding: 4px 16px 10px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        scroll-snap-type: x proximity;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+        box-sizing: border-box;
+    }
+
+    .list-2 li {
+        flex: 0 0 auto;
+        scroll-snap-align: start;
     }
 
     .list-3 {
@@ -5307,6 +5320,41 @@ textarea.w-select {
         justify-content: center;
         gap: 8px;
         margin-right: 0;
+    }
+
+    .logos-quote-block .list-3 {
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logos-quote-block .list-item-7 {
+        width: 100%;
+        margin: 0 0 12px;
+        text-align: center;
+    }
+
+    .logos-quote-block .list-7 {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logos-quote-block .list-7 li {
+        width: 100%;
+        margin: 0 0 8px;
+        padding: 0;
+        text-align: center;
+    }
+
+    .logos-quote-block .button-2 {
+        width: min(225px, 80vw);
+        max-width: 225px;
+        display: inline-block;
+        margin: 0;
     }
 
     .button-2 {
